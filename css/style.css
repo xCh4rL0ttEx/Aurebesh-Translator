@@ -73,6 +73,7 @@ textarea::placeholder{color:var(--ink-dim)}
 .names{font-size:.9rem;color:var(--ink-dim);overflow-wrap:anywhere;max-height:200px;overflow:auto}
 
 /* Buttons */
+[hidden]{display:none!important}
 .btn{padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--surface-raised);font-size:.9rem;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s}
 .btn:hover{border-color:var(--accent)}
 .btn-primary{background:var(--accent);border-color:transparent;color:#1d0b2e}
@@ -102,7 +103,7 @@ button.tile:active{background:rgba(192,132,252,.22)}
 
 /* Footer */
 .site-footer{padding:8px 0 calc(16px + env(safe-area-inset-bottom,0px));font-size:.86rem;color:var(--ink-dim)}
-.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;padding:16px 22px;border-radius:18px}
+.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;padding:16px 22px;border-radius:18px}
 
 /* Toast */
 .toast{position:fixed;right:20px;bottom:20px;z-index:40;padding:11px 16px;border-radius:8px;background:var(--surface-raised);border:1px solid var(--accent);font-size:.88rem;font-weight:500;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}

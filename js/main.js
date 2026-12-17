@@ -142,5 +142,12 @@
   $('back').addEventListener('click',function(){typed.pop();showRead()});
   $('reset').addEventListener('click',function(){typed=[];showRead()});
 
+  /* Install button and offline copy */
+  var installer=null,installBtn=$('install');
+  addEventListener('beforeinstallprompt',function(e){e.preventDefault();installer=e;installBtn.hidden=false});
+  addEventListener('appinstalled',function(){installBtn.hidden=true;toast('Installed')});
+  installBtn.addEventListener('click',function(){if(installer){installer.prompt();installer=null;installBtn.hidden=true}});
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+
   update();showRead();
 })();

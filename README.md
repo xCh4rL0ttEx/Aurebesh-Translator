@@ -13,6 +13,7 @@ Turns English into Aurebesh, the alphabet from Star Wars, in the same theme as [
 - **Save as picture:** makes an image you can post anywhere
 - **Read:** tap the symbols you can see and read them in English
 - **Alphabet:** every letter, joined letter and number with its name
+- **Web app:** install it on your phone or computer, and it works offline too
 
 Nothing you type leaves your device.
 
@@ -23,7 +24,7 @@ Nothing you type leaves your device.
 | HTML | The page |
 | CSS | The theme |
 | TypeScript | The translator (`ts/aurebesh.ts`, compiled to `js/aurebesh.js`) |
-| JavaScript | The buttons, pages and pictures (`js/main.js`) |
+| JavaScript | The buttons, pages and pictures (`js/main.js`) and offline use (`sw.js`) |
 | Ruby | The command line version, a small API, tests and the letter list |
 
 ## Ruby version
