@@ -1,6 +1,6 @@
 /* keeps a copy so the app works offline */
 const CACHE='aurebesh';
-const FILES=['./','css/style.css','js/letters.js','js/aurebesh.js','js/main.js','fonts/AurebeshAF-Legends.woff2','images/icon.svg'];
+const FILES=['./','css/style.css','js/sky.js','js/letters.js','js/aurebesh.js','js/main.js','fonts/AurebeshAF-Legends.woff2','images/icon.svg'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));

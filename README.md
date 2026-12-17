@@ -24,7 +24,7 @@ Nothing you type leaves your device.
 | HTML | The page |
 | CSS | The theme |
 | TypeScript | The translator (`ts/aurebesh.ts`, compiled to `js/aurebesh.js`) |
-| JavaScript | The buttons, pages and pictures (`js/main.js`) and offline use (`sw.js`) |
+| JavaScript | The buttons, pages and pictures (`js/main.js`), the star background (`js/sky.js`) and offline use (`sw.js`) |
 | Ruby | The command line version, a small API, tests and the letter list |
 
 ## Ruby version
